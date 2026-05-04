@@ -1,10 +1,6 @@
 #!/data/data/com.termux/files/usr/bin/bash
 
-# Directories to delete on boot
-export TERMUX_BOOT_DEL_DIRS="Documents Movies Music Pictures"
-export ANDROID_FS="$HOME/android"
-
-# Define an array
+# Define an array - set in zshrc
 dirs=($TERMUX_BOOT_DEL_DIRS)
 
 # Get each array value
