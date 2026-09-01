@@ -92,7 +92,7 @@ themes in the `colors/premade` directory. (yanked from termux styling)
 
 path: `colors/premade/gnometerm-new.properties`
 
-### gnometerm-new
+### gnometerm
 
 ![gnometerm](screenshots/premade/gnometerm.png)
 
@@ -124,7 +124,7 @@ path: `colors/premade/nancy.properties`
 
 path: `colors/premade/nord.properties`
 
-### rydgel
+### rosé-pine-moon
 
 ![rosé-pine-moon](screenshots/premade/rosé-pine-moon.png)
 
