@@ -39,44 +39,44 @@ cd $HOME/dotfiles/termux && rm colors.properties && ln -s colors/$1 && termux-re
 
 ## Custom Themes
 
-themes in the `colors/custom` directory
+themes in the `colors/custom` directory. All themes are prepended with `light.` or `dark.` depending on type of color scheme.
 
 ### 2cyan
 
-![2cyan](screenshots/custom/2cyan.jpg)
+![2cyan](screenshots/custom/dark.2cyan.jpg)
 
 path: `colors/custom/dark.2cyan.properties`
 
 ### astromoose
 
-![astromoose](screenshots/custom/astromoose.jpg)
+![astromoose](screenshots/custom/dark.astromoose.jpg)
 
 path: `colors/custom/dark.astromoose.properties`
 
 ### dawn
 
 
-![dawn](screenshots/custom/dawn.jpg)
+![dawn](screenshots/custom/dark.dawn.jpg)
 
 path: `colors/custom/dark.dawn.properties`
 
 
 ### hybrid
 
-![hybrid](screenshots/custom.hybrid.jpg)
+![hybrid](screenshots/custom/dark.hybrid.jpg)
 
 path: `colors/custom/dark.hybrid.properties`
 
 ### kasugano
 
-![kasugano](screenshots/custom/kasugano.jpg)
+![kasugano](screenshots/custom/dark.kasugano.jpg)
 
 path: `colors/custom/dark.kasugano.properties`
 
 
 ### neon
 
-![neon](screenshots/custom/neon.jpg)
+![neon](screenshots/custom/dark.neon.jpg)
 
 path: `colors/custom/dark.neon.properties`
 
