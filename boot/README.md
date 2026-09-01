@@ -17,9 +17,23 @@ Scripts are run in the sort order. Usually I have a single  script that loads ot
 
 I like to name my script `up.sh`, so the path is `boot/up.
 
-### Keep scripts awake0
+### Keep scripts awake
 
 Beginning scripts with `termux-wake-lock` will prevent accidental naps.
 
 >[!tip]
 > *Don't forget to make your scripts executable with `chmod +x up.sh`*
+
+## Including other external scripts in `up.sh`
+
+To include other scripts into `up.sh` simply `source` them in the `up.sh` script
+
+```
+# up.sh
+
+source path/to/script1.sh
+
+source path/to/script2.sh
+```
+
+This way you have direct control over the order they execute in.

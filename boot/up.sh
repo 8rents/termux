@@ -1,14 +1,8 @@
-#!/data/data/com.termux/files/usr/bin/bash
+#!/data/data/com.termux/files/usr/bin/zsh
 
-# Define an array - set in zshrc
-dirs=($TERMUX_BOOT_DEL_DIRS)
+# Termux Boot Script - Runs on system start
+# =========================================
+# @ ~/.termux/boot/up.sh
+# Source whatever scripts you need from this file
 
-# Get each array value
-for dir in "${dirs[@]}"; do
- # Path to homw foler + dir
- d="$ANDROID_FS/$dir"
- # check to see if dir exists
- if [ -d "$d" ]; then
-   rm -rf $d
- fi
-done
+# Currently there are no scripts being sourced from this file, otherwise they would appear here

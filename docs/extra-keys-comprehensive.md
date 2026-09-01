@@ -1,4 +1,4 @@
-# Brent's Extra Soft Keys
+# Brent's Extra Soft Keys - Comorehensive Model-.
 
 > *In Termux I try to take full advantage of the extra soft keys that are available and customize them mainly for tmux* 
 
@@ -52,7 +52,7 @@ Truely an extensive amount of pop up keys for tmux / git.
    - new
    - renamed
    - detach
-7. wind
+7. window
    - menu
    - list
    - new
@@ -85,11 +85,11 @@ Truely an extensive amount of pop up keys for tmux / git.
      - down
      - left
 10. text
-    - clear
-    - line(start,end)
-    - word(start,end)
-    - paste(copy,cut,list,paste)
-    - command(prev,next)
+	- clea
+	- line(start,end
+	- word(start,end)
+	- paste(copy,cut,list,
+	- command(prev,next)
 11. prev
     - session
     - window
