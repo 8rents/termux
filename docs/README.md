@@ -3,6 +3,10 @@
 - [Project README](../README.md)
 - [Project License](../LICENCE.md)
 
+## Picking a Color Scheme
+
+You can use the *Termux Styling* plugin or you can DIY. To DIY checkout the [Colors Directory README](colors/README.md)
+
 ## Setting up Termux
 
 1. [Installing & Updating Termux](01-installing-updating-termux.md)
