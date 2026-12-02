@@ -17,23 +17,29 @@
 
 ## Install from f-droid
 
-Make sure to install from the f-droid repository. 
+Make sure to install from the GitHub or the f-droid version of Termux. 
 
 The Google Play version lacks all of the features that the f-droid version has.
 
-I recommend installing NeoStore as of a front end to f-droid for a bit more pleasant of an app store experience. You can easily just search Google and download without installing f-droid or NeoStore.
+> Currently I install the Github version of Termux through Obtainium.
+
+## Using a proper keyboard
+
+Hackers keyboard is a decent choice to start with, clever keys with a little comfiguration, seems like it could be a good choice.
 
 ## Enable Termux styling
 
-This will also be an app download from f-droid. This gives quick access to premade themes and nerd fonts for making a super cool looking terminal.
+~~This will also be an app download from f-droid. This gives quick access to premade themes and nerd fonts for making a super cool looking terminal.~~
 
-Once the Termux styling app is installed you can just the font and theme by holding any where in the terminal until the menu pops up. Then hit more > styles. Then you can pick a font or premade theme.
+~~Once the Termux styling app is installed you can just the font and theme by holding any where in the terminal until the menu pops up. Then hit more > styles. Then you can pick a font or premade theme.~~
 
-My current font / theme pair is hack font / catppuccin mocha.
+Instead of installing Termux Styling as an app, this repo includes the assets as a submodule, in `lib/termux-styling`.
+
+
+- My current font / theme pair is: `Meslo font` / `Gnome Terminal New`
 
 ## Updating The command line 
 
-When you first open a Debian command line it's usually a good thing to do a full system upgrade. This can be accomplished by running:
 
 ```bash
 apt update && apt full-upgrade -y

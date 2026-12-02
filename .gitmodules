@@ -1,0 +1,8 @@
+[submodule "colors"]
+	path = colors
+	url = https://github.com/8rents/colors
+	branch = termux
+
+[submodule "ts"]
+	path = termux-styling
+	url = https://github.com/termux/termux-styling

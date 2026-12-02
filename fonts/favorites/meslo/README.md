@@ -1,28 +1,25 @@
-# Meslo: Font Family
+# meslo nerd font
 
 ---
 
-## Variant
+The name as been shortened to `meslo` for simplicity. The variant of Meslo is `MesloLGLDZNerdFontMono`.
 
-This variant of meslo is:
+Starting from the end of that garble of letters:
 
-- `Nerd-Font` - Contains Icons
-- `Mono` - Monospaced 
-- `LGL` - Line Gap Large
-- `DZ` - Dotted Zero instead of slashed zero
+- `Mono` - Monospaced variant. Every character has the same width
+- `NerdFont` - Patched Meslo and contains all the icons
+- `DZ` - [Dotted Zero] The original Meslo had a dash through the zero to distingish it from a uppercase O. This Meslo has a dot in the middle of the zero,
+-  `LGL` - Line Gap (Line Height) Large
+- `mma` Meslo!*
 
-## Within the MesloLGLDZ-Nerd-Font-Mono Family
+In this folder we have four variants within the above Meslo family. Their names have been shortened as well.
 
-- `Regular.ttf`
-- `Bold.ttf`
-- `Italic.ttf`
-- `BoldItalic.ttf`
+- `regular.ttf`
+- `bold.ttf`
+- `italic.ttf`
+- `bolditalic.ttf`
 
-## Naming Convention
+When symlinking these fonts from the `.termux` folder:
 
-Since I will only be using the `LGLDZ-Nerd-Mono` Variant, the copied folder has been renamed to `meslo` and the containing font renamed to:
-
-- `r.ttf` - Regular
-- `b.ttf` - Bold
-- `i.ttf` - Italic
-- `bi.ttf` - Bold Italic
+```
+ln -s fonts/favorites/meslo/regular.ttf font.ttf
